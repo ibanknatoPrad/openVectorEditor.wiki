@@ -17,4 +17,4 @@ https://www.nordgen.org/vart-arbete/svalbard-global-seed-vault/
 я не буду ждать в следующийх жизнях ни в моём барген радиохулигонов. а сам соберу приB@рg и в .........
 
 
-
+ØT ЛЕВАН BA℞gaveliДЗЭ€ ibanknatoPrad to fu©hu₽r bArgen$ ($ = Medi©@L ©uMB°Л $©унь и вглазах посвЭ€тлеет)
