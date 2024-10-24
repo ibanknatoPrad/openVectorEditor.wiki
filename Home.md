@@ -1,4 +1,4 @@
-Welcome to the openVectorEditor wiki!
+# [Welcome to the openVectorEditor wiki!](https://github.com/ibanknatoPrad/openVectorEditor/wiki)
 
 https://barionleg.github.io/MolPaintJS/docs/index.html
 
@@ -31,4 +31,6 @@ https://ibanknatoprad.github.io/openVectorEditor/version/18.1.9/index.html#/Edit
 
 ![image](https://github.com/ibanknatoPrad/openVectorEditor/assets/102619282/6d5f59a3-b69f-4abb-98e9-2462aba5a741)
 
+DBÅRginal PhysiCChemiE 🔚 🔝 🔽 ➡ enad aß'Yλ'y isometriskÅll av 📴 det LOMONOSOB ÅNgSTRÖM MENdELEEB  LAm'ß P_Rußiჼ, då 'a', gehn för spaciern, eller ute och cycklar 🚴 med 'själva' ...
 
+i.b. 🛑 &ÅTTA
