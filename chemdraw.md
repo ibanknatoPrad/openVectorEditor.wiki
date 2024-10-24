@@ -1,5 +1,7 @@
 [Welcome to the chemdraw wiki!](https://github.com/composarc/chemdraw/wiki/)
 
+https://guides.library.stanford.edu/scilib-software/chemdraw-help
+
 https://composarc.github.io/chemdraw/ChemDoodle/samples/SketcherFull.html
 
 ![image](https://github.com/user-attachments/assets/0e5f7120-dbd3-4997-a36e-0f8c11daa555)
