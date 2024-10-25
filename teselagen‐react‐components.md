@@ -1,7 +1,7 @@
 [Welcome to the teselagen-react-components wiki!
 ](https://github.com/aibolem/teselagen-react-components/wiki)
 
-https://aibolem.github.io/teselagen-react-components/
+https://aibolem.github.io/teselagen-react-components/index2.html
 
 https://teselagen.github.io/teselagen-react-components/#/DataTable
 
