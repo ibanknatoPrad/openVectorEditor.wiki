@@ -31,7 +31,7 @@ After creation on RDKit_minimal.js by build_rdkitjs.sh have to goes script inclu
 
 // Okabe_Ito colormap from  https://jfly.uni-koeln.de/color/
 
-wich is about great challenge to help daltonics ... 
+wich is about great challenge to help daltonics ... https://rrzk.uni-koeln.de/hpc-projekte/hpc/ramses
 
 
 ![image](https://github.com/user-attachments/assets/a23660ca-ca79-49a3-9340-39fbfe0b3435)
@@ -60,5 +60,6 @@ https://aibolem.github.io/rdkit/Code/Demos/RDKit/Basement/xpcom/test.html
 
 ![image](https://github.com/user-attachments/assets/4a04aa4b-6004-490e-a327-05aef923e55b)
 
+Japanese pages missing: https://jfly.uni-koeln.de/html/Students.html
 
 links to explore: https://github.com/search?q=repo%3Ardkit%2Frdkit++language%3AHTML&type=code
