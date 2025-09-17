@@ -1,5 +1,7 @@
 # [Welcome to the openVectorEditor wiki!](https://github.com/ibanknatoPrad/openVectorEditor/wiki)
 
+lokalt: file:///L:/Clones_github/openVectorEditor-gh-pages/openVectorEditor-gh-pages/index.html
+
 https://barionleg.github.io/MolPaintJS/docs/index.html
 
 https://www.ipb-halle.de
