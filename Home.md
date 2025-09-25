@@ -45,7 +45,12 @@ https://www.nordgen.org/vart-arbete/svalbard-global-seed-vault/
 
 https://ibanknatoprad.github.io/openVectorEditor/pbs_2024.02.24.581870v1.full.pdf
 
+<img width="1191" height="598" alt="image" src="https://github.com/user-attachments/assets/7b277661-aa30-4b77-8692-e692222bbb91" />
+
+
 https://ibanknatoprad.github.io/openVectorEditor/uR_pbs_2024.02.24.581870v1.full.pdf
+
+
 
 
 ØT ЛЕВАН BA℞gaveliДЗЭ€ ibanknatoPrad to fu©hu₽r bArgen$ ($ = Medi©@L ©uMB°Л $©унь и вглазах посвЭ€тлеет)
