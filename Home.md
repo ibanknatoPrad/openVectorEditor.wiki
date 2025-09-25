@@ -43,6 +43,10 @@ https://www.nordgen.org/vart-arbete/svalbard-global-seed-vault/
 Да храниться семья (7ьЯR) моё от семЯ® (7я®) моего ведь у моего Дед были 6 братьев. и Э€то пишеться как б (Б), но мы не пишем $ ©A₽µтал bökstav, som läkarna av bargenetisk purposes! боюсь тогда помрут многие. я столько видел уже, что мне жалко тех персонал, что прячуться поД секрет иде ... но от сПитнисар мойх нет кромки где смогут утойться. 
 я не буду ждать в следующийх жизнях ни в моём барген радиохулигонов. а сам соберу приB@рg и в .........
 
+https://ibanknatoprad.github.io/openVectorEditor/pbs_2024.02.24.581870v1.full.pdf
+
+https://ibanknatoprad.github.io/openVectorEditor/uR_pbs_2024.02.24.581870v1.full.pdf
+
 
 ØT ЛЕВАН BA℞gaveliДЗЭ€ ibanknatoPrad to fu©hu₽r bArgen$ ($ = Medi©@L ©uMB°Л $©унь и вглазах посвЭ€тлеет)
 
